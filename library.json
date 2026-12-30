@@ -1,0 +1,41 @@
+{
+    "name": "bq25758_multiplatform",
+    "version": "1.0.0",
+    "description": "C++ library for the TI BQ25758 and BQ25758A bidirectional buck-boost controllers",
+    "keywords": [
+        "bq25758",
+        "bq25758a",
+        "buck-boost",
+        "power-supply",
+        "converter",
+        "arduino",
+        "esp32",
+        "stm32",
+        "rp2040",
+        "i2c"
+    ],
+    "authors": [
+        {
+            "name": "Theo Heng",
+            "email": "theoheng@icloud.com",
+            "maintainer": true
+        }
+    ],
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/theohg/bq25758_multiplatform"
+    },
+    "license": "MIT",
+    "frameworks": [
+        "arduino",
+        "raspberrypi-pico"
+    ],
+    "platforms": "*",
+    "build": {
+        "srcDir": "src",
+        "includeDir": "include",
+        "flags": [
+            "-I include"
+        ]
+    }
+}
