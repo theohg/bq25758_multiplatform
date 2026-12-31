@@ -9,7 +9,7 @@
 
 A C++ library for the **[BQ25758](https://www.ti.com/product/BQ25758)** and **[BQ25758A](https://www.ti.com/product/BQ25758A)** bidirectional buck-boost controllers from Texas Instruments via I2C. It supports Arduino, ESP32, STM32, and RP2040 targets and uses a per-instance bus handle so multiple buses or devices can be used without global transport state.
 
-> **Status:** compiled for every supported platform and tested against a register model. Not yet tested on a real chip, so there is no tagged release yet.
+> **Status:** compiled for every supported platform and tested against a register model. Not yet tested on a real chip: 1.0.0 follows once it has been.
 
 ## Features
 
@@ -78,7 +78,7 @@ Add to your `platformio.ini`:
 
 ```ini
 lib_deps =
-        https://github.com/theohg/bq25758_multiplatform.git
+    https://github.com/theohg/bq25758_multiplatform.git#v0.9.0
 ```
 
 ### Arduino IDE

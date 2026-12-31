@@ -16,7 +16,7 @@
 #pragma once
 #include "bq25758_platform_i2c.h"
 
-#define BQ25758_LIB_VERSION          ("1.0.0")
+#define BQ25758_LIB_VERSION          ("0.9.0")
 
 #define BQ25758_I2C_ADDR_DEFAULT     0x6B
 

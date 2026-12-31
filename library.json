@@ -1,6 +1,6 @@
 {
     "name": "bq25758_multiplatform",
-    "version": "1.0.0",
+    "version": "0.9.0",
     "description": "C++ library for the TI BQ25758 and BQ25758A bidirectional buck-boost controllers",
     "keywords": [
         "bq25758",
